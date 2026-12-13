@@ -74,5 +74,8 @@ templates:
         copyToLib: true
     build:
       - project: ./packages/$packageSource$/Img32_Library.dproj
+      # FMX support (Img32.FMX): needs Img32_Library, available from Delphi 10.3
+      - project: ./packages/$packageSource$/Img32_FMX.dproj
+        excludeCompilers: [delphixe2, delphixe3, delphixe4, delphixe5, delphixe6, delphixe7, delphixe8, delphi10.0, delphi10.1, delphi10.2]
     design:
       - project: ./packages/$packageSource$/Img32_VCL_Dsgn.dproj
